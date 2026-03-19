@@ -1,0 +1,23 @@
+# ROS2 build artifacts
+build/
+install/
+log/
+
+# VS Code settings
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE files
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Specific package to ignore
+src/my_turtle_pkg/
